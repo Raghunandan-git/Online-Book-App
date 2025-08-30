@@ -1,0 +1,107 @@
+[
+  {
+    "id": "u1",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "password": "hashedpassword1",
+    "isAdmin": false
+  },
+  {
+    "id": "u2",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "password": "hashedpassword2",
+    "isAdmin": false
+  },
+  {
+    "id": "u3",
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "password": "hashedpassword3",
+    "isAdmin": true
+  },
+  {
+    "id": "u4",
+    "name": "Diana Prince",
+    "email": "diana@example.com",
+    "password": "hashedpassword4",
+    "isAdmin": false
+  },
+  {
+    "id": "u5",
+    "name": "Ethan Hunt",
+    "email": "ethan@example.com",
+    "password": "hashedpassword5",
+    "isAdmin": false
+  },
+  {
+    "id": "u6",
+    "name": "Fiona Gallagher",
+    "email": "fiona@example.com",
+    "password": "hashedpassword6",
+    "isAdmin": false
+  },
+  {
+    "id": "u7",
+    "name": "George Bailey",
+    "email": "george@example.com",
+    "password": "hashedpassword7",
+    "isAdmin": false
+  },
+  {
+    "id": "u8",
+    "name": "Hannah Baker",
+    "email": "hannah@example.com",
+    "password": "hashedpassword8",
+    "isAdmin": false
+  },
+  {
+    "id": "u9",
+    "name": "Ian Malcolm",
+    "email": "ian@example.com",
+    "password": "hashedpassword9",
+    "isAdmin": false
+  },
+  {
+    "id": "u10",
+    "name": "Jasmine Lee",
+    "email": "jasmine@example.com",
+    "password": "hashedpassword10",
+    "isAdmin": false
+  },
+  {
+    "id": 11,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "$2b$10$b.ZrBsQ42tf1EPRA3W6Yc.QXqpceyaaDjHDoLpVY6XjogT0kYhgBi",
+    "isAdmin": false
+  },
+  {
+    "id": 12,
+    "name": "Bharath",
+    "email": "Bharath@example.com",
+    "password": "$2b$10$kS9m9IeLVK7XuU6ymNyaJOw/clx8B3HMStiHN7Dkmfgqg58eCHVuW",
+    "isAdmin": false
+  },
+  {
+    "id": 13,
+    "name": "Doe",
+    "email": "Doe@example.com",
+    "password": "$2b$10$0MFJISq7T9PHPI1HpFUlH.sCpSn27PfdtRJ4DZ5o82QpXGBoecTaC",
+    "isAdmin": false
+  },
+  {
+    "id": 14,
+    "name": "dansri",
+    "email": "Dansri@gmail.com",
+    "password": "$2b$10$9j9kMEqo2OhID.h1zjFTS.XB9cgIsvs1eHS.3kBYXEacoWxVGZ716",
+    "isAdmin": false
+  },
+  {
+    "id": 15,
+    "name": "Anshi",
+    "email": "Anshi@gmail.com",
+    "password": "$2b$10$T85F5nYuZehm0KW1rL8z8.tgXXm9ZaYOjIIk7RjE9DGkfmmnI.iia",
+    "isAdmin": false
+  }
+]

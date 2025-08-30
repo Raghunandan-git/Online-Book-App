@@ -1,0 +1,91 @@
+[
+    {
+      "isbn": "9780143127741",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "reviews": {
+        
+      }
+    },
+    {
+      "isbn": "9780143127742",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "reviews": {
+        "john_doe": "Amazing sci-fi read!",
+        "jane_smith": "Very technical, but fun."
+      }
+    },
+    {
+        "isbn": "9780143127743",
+        "title": "1984",
+        "author": "George Orwell",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        }
+    },
+    {
+        "isbn": "9780143127744",
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    },
+    {
+        "isbn": "9780143127745",
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    },
+    {
+        "isbn": "9780143127746",
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    },
+    {
+        "isbn": "9780143127747",
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    },
+    {
+        "isbn": "9780143127748",
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    },
+    {
+        "isbn": "9780143127749",
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "author": "J.K. Rowling",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    },
+    {
+        "isbn": "9780143127750",
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "reviews": {
+          "john_doe": "Amazing sci-fi read!",
+          "jane_smith": "Very technical, but fun."
+        } 
+    }
+]
